@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price
+PROD-001,Product 1,Beauty,1507.42
+PROD-002,Product 2,Beauty,730.48
+PROD-003,Product 3,Sports,4788.02
+PROD-004,Product 4,Sports,940.23
+PROD-005,Product 5,Beauty,1147.8
+PROD-006,Product 6,Apparel,1597.38
+PROD-007,Product 7,Home & Kitchen,2740.08
+PROD-008,Product 8,Home & Kitchen,4436.56
+PROD-009,Product 9,Beauty,3849.62
+PROD-010,Product 10,Sports,3598.16
+PROD-011,Product 11,Apparel,1039.87
+PROD-012,Product 12,Home & Kitchen,1915.88
+PROD-013,Product 13,Electronics,2495.34
+PROD-014,Product 14,Beauty,906.64
+PROD-015,Product 15,Home & Kitchen,1511.46
+PROD-016,Product 16,Home & Kitchen,1679.0
+PROD-017,Product 17,Home & Kitchen,809.93
+PROD-018,Product 18,Apparel,2840.15
+PROD-019,Product 19,Home & Kitchen,3583.14
+PROD-020,Product 20,Beauty,534.67
+PROD-021,Product 21,Apparel,2508.39
+PROD-022,Product 22,Electronics,3953.61
+PROD-023,Product 23,Apparel,3789.35
+PROD-024,Product 24,Electronics,4111.35
+PROD-025,Product 25,Apparel,2350.56
+PROD-026,Product 26,Beauty,4137.67
+PROD-027,Product 27,Electronics,1354.61
+PROD-028,Product 28,Beauty,1930.89
+PROD-029,Product 29,Apparel,1045.51
+PROD-030,Product 30,Sports,2442.93

@@ -1,0 +1,17 @@
+# E-Commerce Churn & RFM Customer Analytics Pipeline
+
+An end-to-end, reproducible analytics pipeline that ingests messy raw e-commerce CSV data, cleans and flags price outliers with **pandas & NumPy**, loads into a **Dockerized PostgreSQL** star schema using idempotent upserts, and calculates **RFM (Recency, Frequency, Monetary) & Churn segments** using SQL window functions.
+
+## Architecture
+`Raw CSVs (generate_data.py)` → `Cleaning & Z-Score Outlier Detection (extract_clean.py)` → `Docker PostgreSQL Star Schema (load_postgres.py)` → `RFM & Churn Segmentation (analytics_queries.sql)`
+
+## Key Engineering Highlights
+- **Data Quality & Anomaly Detection:** Handles duplicate `order_id`s, mixed date formats (`YYYY-MM-DD` / `DD/MM/YYYY`), missing regions, and quarantines invalid rows. Flags extreme order outliers using NumPy Z-score (`|z| > 3`).
+- **Star Schema & Indexing:** Normalized `dim_customers`, `dim_products`, `fact_orders`, and `customer_rfm_scores` tables with indexes on `(customer_id)` and `(order_date)`.
+- **Idempotent Loading:** Uses PostgreSQL `ON CONFLICT ... DO UPDATE` so re-running the pipeline never duplicates records.
+- **SQL Analytics:** Uses CTEs and `NTILE(5)` window functions to segment customers into *Champions*, *Loyal*, *Potential Loyalist*, *At Risk*, *Needs Attention*, and *Churned*.
+
+## How to Run Locally
+1. **Start PostgreSQL via Docker:**
+   ```bash
+   docker compose up -d
